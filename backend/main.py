@@ -1,3 +1,4 @@
+import os
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
@@ -25,3 +26,8 @@ async def ask_buddy(req: QueryRequest):
     # The agent returns a JSON with: sql, explanation, data, insight [cite: 41-43]
     result = get_analyst_response(req.question, req.model_name, req.session_id)
     return {"output": result}
+
+if __name__ == "__main__":
+    import uvicorn
+    port = int(os.environ.get("PORT", 8000))
+    uvicorn.run("main:app", host="0.0.0.0", port=port, reload=True)
