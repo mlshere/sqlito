@@ -1,1 +1,13 @@
+# Environment files
 backend/.env
+frontend/.env
+
+# Dependencies
+frontend/node_modules/
+backend/.venv/
+
+# Python cache
+**/__pycache__/
+
+# Generated at runtime
+backend/chat_memory.db
