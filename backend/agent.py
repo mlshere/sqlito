@@ -70,7 +70,7 @@ def get_analyst_response(user_input, model_name, session_id):
         llm=llm,
         toolkit=toolkit,
         verbose=True,
-        agent_type=AgentType.OPENAI_TOOLS,
+        agent_type=AgentType.OPENAI_FUNCTIONS,
         prefix=system_message,
         handle_parsing_errors=True,
     )
