@@ -14,7 +14,8 @@ function App() {
   const handleQuery = async (question) => {
     setLoading(true);
     try {
-      const res = await axios.post("http://localhost:8000/ask", {
+      const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:8000";
+      const res = await axios.post(`${apiUrl}/ask`, {
         question,
         model_name: model,
         session_id: "user_contest_session"
