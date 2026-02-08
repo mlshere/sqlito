@@ -1,0 +1,20 @@
+# AI Orchestration & Agents
+langchain==0.3.0
+langchain-openai==0.2.0
+langchain-community==0.3.0
+langchainhub
+
+# API & Server
+fastapi
+uvicorn
+pydantic>=2.0
+python-dotenv
+
+# Database & Vector Store
+sqlalchemy
+chromadb
+langchain-chroma
+pysqlite3
+# Utilities
+pandas
+requests
